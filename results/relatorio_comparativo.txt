@@ -1,0 +1,4 @@
+Impacto das políticas de energia em relação ao cenário base:
+- Cenário Automatizado: economia de 0.4% em kWh (1.2 kWh), cerca de R$ 1.10 e 0.1 kg de CO₂ evitados.
+- Cenário Trabalho Híbrido: economia de 5.1% em kWh (15.7 kWh), cerca de R$ 14.92 e 1.1 kg de CO₂ evitados.
+- Cenário Híbrido + Solar: economia de 17.8% em kWh (55.1 kWh), cerca de R$ 52.35 e 3.9 kg de CO₂ evitados.
